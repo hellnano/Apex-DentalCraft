@@ -13,6 +13,7 @@ name: Compilar versiones
 
 on:
   push:
+    branches: [ci/test-run]
     tags:
       - "v[0-9]+.[0-9]+.[0-9]+*"
       - "[0-9]+.[0-9]+.[0-9]+*"
